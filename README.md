@@ -14,7 +14,10 @@ I build things. Software things.
 Watch your Claude Code and Codex sessions in a pixel-art studio. When a session needs your attention, its pal heads to the front desk.
 
 <a href="https://github.com/andretmarques/pixel-agent-pals">
-  <img src="https://raw.githubusercontent.com/andretmarques/pixel-agent-pals/b98b20bf037607774d95cd2af4aa31d48f885b33/docs/question.png" width="640" alt="Pixel Agent Pals studio with agents at their desks and one asking a question at the front desk">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/andretmarques/pixel-agent-pals/main/docs/hero.gif">
+    <img src="https://raw.githubusercontent.com/andretmarques/pixel-agent-pals/main/docs/hero.png" width="640" alt="Pixel Agent Pals mascots wave beside tablet and phone views of the studio as an agent visits the front desk.">
+  </picture>
 </a>
 
 ## More projects
