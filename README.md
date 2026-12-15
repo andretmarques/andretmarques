@@ -1,6 +1,8 @@
 <picture>
+  <source media="(prefers-color-scheme:dark) and (prefers-reduced-motion: no-preference)" srcset="lisbon-waterfront-dark-wave.webp">
+  <source media="(prefers-color-scheme:dark)" srcset="lisbon-waterfront-dark-still.webp">
   <source media="(prefers-reduced-motion: no-preference)" srcset="lisbon-waterfront-wave.webp">
-  <img src="lisbon-waterfront-still.webp" alt="Pixel art of Lisbon at dusk with Opus and Astra waving beside the Tagus.">
+  <img src="lisbon-waterfront-still.webp" alt="Pixel art of Lisbon with Opus and Astra waving beside the Tagus.">
 </picture>
 
 # André Marques
