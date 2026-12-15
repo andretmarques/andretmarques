@@ -15,6 +15,39 @@ I build things. Software things.
 
 I gave my Claude Code and Codex sessions a pixel-art studio. When a Pal needs me, it heads to the front desk.
 
+<a href="https://github.com/andretmarques/pixel-agent-pals">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/andretmarques/pixel-agent-pals/main/docs/hero.gif">
+    <img src="https://raw.githubusercontent.com/andretmarques/pixel-agent-pals/main/docs/hero.png" width="640" alt="Pixel Agent Pals mascots wave beside tablet and phone views of the studio as an agent visits the front desk.">
+  </picture>
+</a>
+
+### Say hello at the studio
+
+<details name="studio-bell">
+<summary>Ring for Opus</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="studio-opus-wave.webp">
+  <img src="studio-opus-still.webp" width="384" alt="Opus waves beside a glowing pixel coffee cup.">
+</picture>
+
+*“Come in. I made coffee. It’s pixel-sized.”*
+
+</details>
+
+<details name="studio-bell">
+<summary>Ring for Astra</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="studio-astra-wave.webp">
+  <img src="studio-astra-still.webp" width="384" alt="Astra waves beside a glowing pixel star.">
+</picture>
+
+*“You found the studio. I left the stars on.”*
+
+</details>
+
 <details>
 <summary>Open a Pals front-desk call</summary>
 
@@ -27,17 +60,8 @@ Sol walks to the front desk when Codex has a question. The studio reads the wait
 
 </details>
 
-<a href="https://github.com/andretmarques/pixel-agent-pals">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/andretmarques/pixel-agent-pals/main/docs/hero.gif">
-    <img src="https://raw.githubusercontent.com/andretmarques/pixel-agent-pals/main/docs/hero.png" width="640" alt="Pixel Agent Pals mascots wave beside tablet and phone views of the studio as an agent visits the front desk.">
-  </picture>
-</a>
-
 <details>
-<summary>See how the Lisbon banner adapts</summary>
-
-Both themes use the same set of 31 locked shapes, including the Pals’ poses. The dark palette is applied after each frame is assembled. Your browser chooses a 13-frame loop or a still for its color scheme and motion settings.
+<summary>Open the Lisbon postcards</summary>
 
 <table>
   <tr><th scope="col">Dusk</th><th scope="col">Night</th></tr>
