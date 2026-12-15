@@ -1,16 +1,18 @@
-## Hi there 👋
+![Pixel-art panorama of Lisbon and the Tagus at dusk](lisbon-banner.webp)
 
-<!--
-**andretmarques/andretmarques** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# André Marques
 
-Here are some ideas to get you started:
+I build things. Software things.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## [Pixel Agent Pals](https://github.com/andretmarques/pixel-agent-pals)
+
+Watch your Claude Code and Codex sessions in a pixel-art studio. When a session needs your attention, its pal heads to the front desk.
+
+<a href="https://github.com/andretmarques/pixel-agent-pals">
+  <img src="https://raw.githubusercontent.com/andretmarques/pixel-agent-pals/b98b20bf037607774d95cd2af4aa31d48f885b33/docs/question.png" width="640" alt="Pixel Agent Pals studio with agents at their desks and one asking a question at the front desk">
+</a>
+
+## More projects
+
+- [**Kinetic**](https://github.com/andretmarques/Kinetic) lets you tune a PC mouse and keyboard for macOS.
+- [**Debut**](https://github.com/andretmarques/debut) signs, notarizes, and publishes a Mac app to GitHub with one command.
