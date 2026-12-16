@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme:dark) and (prefers-reduced-motion: no-preference)" srcset="lisbon-waterfront-dark-wave.webp">
+  <source media="(prefers-color-scheme:dark) and (prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/andretmarques/andretmarques/4cf7138edb93a3c41112ef101a6d5a538c32e828/lisbon-waterfront-dark-wave.webp">
   <source media="(prefers-color-scheme:dark)" srcset="lisbon-waterfront-dark-still.webp">
-  <source media="(prefers-reduced-motion: no-preference)" srcset="lisbon-waterfront-wave.webp">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/andretmarques/andretmarques/4cf7138edb93a3c41112ef101a6d5a538c32e828/lisbon-waterfront-wave.webp">
   <img src="lisbon-waterfront-still.webp" alt="Pixel art of Lisbon with Opus and Astra waving beside the Tagus.">
 </picture>
 
